@@ -1,0 +1,43 @@
+{
+  "task": "Tech Company Growth Analysis - V2",
+  "timestamp": "2025-11-15T20:42:31.503507",
+  "description": "Demonstrating internal (auto-execute) vs external (request-only) tools",
+  "tool_categories": {
+    "internal": "SearchToolkit - auto-executed",
+    "external": "MathToolkit - returns request only"
+  },
+  "queries": [
+    {
+      "query": "When was Apple Inc founded?",
+      "response": "Apple Inc. was founded in the year 1976.",
+      "tools_used": "search_wiki (internal - auto-executed)"
+    },
+    {
+      "query": "When was Microsoft founded?",
+      "response": "Microsoft was founded in the year 1975.",
+      "tools_used": "search_wiki (internal - auto-executed)"
+    },
+    {
+      "query": "Calculate age difference: Apple (1976) - Microsoft (1975)",
+      "response": "",
+      "tools_used": "math_subtract (external - request only)"
+    },
+    {
+      "query": "Calculate Google's age: 2025 - 1998",
+      "response": "",
+      "tools_used": "math_subtract (external - request only)"
+    },
+    {
+      "query": "Calculate average: (1976 + 1975 + 1998) / 3",
+      "response": "",
+      "tools_used": "math_add, math_divide (external - request only)"
+    }
+  ],
+  "external_tool_requests": [],
+  "summary": {
+    "total_queries": 5,
+    "internal_tool_uses": "search_wiki (queries 1-2)",
+    "external_tool_requests": 0,
+    "key_insight": "Internal tools execute automatically and return results. External tools return a request object that must be handled externally."
+  }
+}

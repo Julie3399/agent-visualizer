@@ -1,0 +1,14 @@
+# Standalone Log Generator Requirements
+# Minimal dependencies for generating agent workflow logs
+
+# Core
+openai>=1.0.0          # OpenAI API for agent intelligence
+
+# Optional (for enhanced toolkits)
+httpx>=0.24.0          # HTTP requests (for search APIs)
+sympy>=1.12            # Symbolic mathematics (for math toolkit)
+python-dotenv>=1.0.0   # Environment variable management
+
+# Note: For production search functionality, also install:
+# - googlesearch-python (Google Search)
+# - duckduckgo-search (DuckDuckGo)

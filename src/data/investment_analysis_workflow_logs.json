@@ -1,0 +1,1109 @@
+[
+    {
+        "timestamp": "2025-11-15T20:54:16.988594+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "worker_created",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "worker_type": "SingleAgentWorker",
+        "role": "A data researcher who can search for company information, founding dates, IPO dates, and market data using web search tools.",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:16.994194+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "worker_created",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "worker_type": "SingleAgentWorker",
+        "role": "A financial analyst who can perform calculations including time differences, growth rates, averages, and other quantitative metrics.",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:16.994287+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "worker_created",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "worker_type": "SingleAgentWorker",
+        "role": "A risk assessor who can evaluate investment risks and opportunities based on research and financial analysis.",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:16.994348+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "worker_created",
+        "worker_id": "d2817200-ae43-4b52-a724-83ff6c0868ee",
+        "worker_type": "SingleAgentWorker",
+        "role": "A report writer who can create comprehensive investment reports with recommendations based on all analyses.",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:17.001439+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001",
+        "description": "Conduct a comprehensive investment analysis comparing Apple, Microsoft, and Google as potential long-term tech stock investments. \n\nThe analysis should cover:\n1. Research Phase:\n   - Find the founding year for each company\n   - Find the IPO (Initial Public Offering) year for each company\n   - Gather any notable historical milestones\n\n2. Financial Analysis Phase:\n   - Calculate the time from founding to IPO for each company\n   - Calculate how many years each company has been public (IPO to 2025)\n   - Calculate the average time-to-IPO across all three companies\n   - Compare which company went public fastest and slowest\n\n3. Risk Assessment Phase:\n   - Evaluate the investment maturity based on years since IPO\n   - Assess the historical growth trajectory patterns\n   - Identify any red flags or opportunities\n\n4. Final Report:\n   - Create an executive summary with key findings\n   - Provide investment recommendations with rationale\n   - Include a data table with all calculated metrics\n   - Rank the companies for long-term investment potential\n\nDeliverable: A comprehensive investment analysis report with data-driven recommendations.",
+        "parent_task_id": null,
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277419+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_decomposed",
+        "parent_task_id": "investment_analysis_001",
+        "subtask_ids": [
+            "investment_analysis_001.1",
+            "investment_analysis_001.2",
+            "investment_analysis_001.3",
+            "investment_analysis_001.4",
+            "investment_analysis_001.5",
+            "investment_analysis_001.6",
+            "investment_analysis_001.7",
+            "investment_analysis_001.8",
+            "investment_analysis_001.9",
+            "investment_analysis_001.10",
+            "investment_analysis_001.11",
+            "investment_analysis_001.12",
+            "investment_analysis_001.13",
+            "investment_analysis_001.14",
+            "investment_analysis_001.15",
+            "investment_analysis_001.16",
+            "investment_analysis_001.17",
+            "investment_analysis_001.18",
+            "investment_analysis_001.19",
+            "investment_analysis_001.20",
+            "investment_analysis_001.21"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277560+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.1",
+        "description": "Find the founding year, IPO year, and notable historical milestones for Apple as an investment target. Deliver a JSON object with keys 'founding_year', 'ipo_year', and 'historical_milestones' (a list of strings).",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277577+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.2",
+        "description": "Find the founding year, IPO year, and notable historical milestones for Microsoft as an investment target. Deliver a JSON object with keys 'founding_year', 'ipo_year', and 'historical_milestones' (a list of strings).",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277584+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.3",
+        "description": "Find the founding year, IPO year, and notable historical milestones for Google as an investment target. Deliver a JSON object with keys 'founding_year', 'ipo_year', and 'historical_milestones' (a list of strings).",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277591+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.4",
+        "description": "Calculate the duration in years from founding to IPO for Apple based on the provided founding year and IPO year. Provide the result as an integer representing the number of years between founding and IPO.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277597+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.5",
+        "description": "Calculate the duration in years from founding to IPO for Microsoft based on the provided founding year and IPO year. Provide the result as an integer representing the number of years between founding and IPO.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277603+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.6",
+        "description": "Calculate the duration in years from founding to IPO for Google based on the provided founding year and IPO year. Provide the result as an integer representing the number of years between founding and IPO.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277608+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.7",
+        "description": "Calculate the number of years Apple has been public from IPO year to the year 2025. Provide the result as an integer representing the number of years since IPO.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277614+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.8",
+        "description": "Calculate the number of years Microsoft has been public from IPO year to the year 2025. Provide the result as an integer representing the number of years since IPO.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277619+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.9",
+        "description": "Calculate the number of years Google has been public from IPO year to the year 2025. Provide the result as an integer representing the number of years since IPO.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277625+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.10",
+        "description": "Calculate the average time-to-IPO across Apple, Microsoft, and Google using their individual time-to-IPO values. Provide the result as a floating-point number rounded to two decimal places.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277631+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.11",
+        "description": "Determine which company among Apple, Microsoft, and Google went public the fastest and which one went public the slowest based on their time-to-IPO values. Return the result as a JSON object with keys 'fastest' and 'slowest' and values being the company names.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277637+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.12",
+        "description": "Evaluate investment maturity for Apple based on years since IPO and any available financial data. Provide a brief textual summary highlighting the maturity state of the investment.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277642+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.13",
+        "description": "Evaluate investment maturity for Microsoft based on years since IPO and any available financial data. Provide a brief textual summary highlighting the maturity state of the investment.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277647+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.14",
+        "description": "Evaluate investment maturity for Google based on years since IPO and any available financial data. Provide a brief textual summary highlighting the maturity state of the investment.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277653+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.15",
+        "description": "Assess the historical growth trajectory pattern for Apple, including key growth phases and significant changes. Deliver a concise textual report summarizing the growth trajectory.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277658+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.16",
+        "description": "Assess the historical growth trajectory pattern for Microsoft, including key growth phases and significant changes. Deliver a concise textual report summarizing the growth trajectory.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277663+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.17",
+        "description": "Assess the historical growth trajectory pattern for Google, including key growth phases and significant changes. Deliver a concise textual report summarizing the growth trajectory.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277669+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.18",
+        "description": "Identify any red flags or investment opportunities for Apple based on historical milestones and financial data. Provide a concise bullet-point list of these observations.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277674+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.19",
+        "description": "Identify any red flags or investment opportunities for Microsoft based on historical milestones and financial data. Provide a concise bullet-point list of these observations.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277684+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.20",
+        "description": "Identify any red flags or investment opportunities for Google based on historical milestones and financial data. Provide a concise bullet-point list of these observations.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:41.277690+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_created",
+        "task_id": "investment_analysis_001.21",
+        "description": "Create a comprehensive investment analysis report comparing Apple, Microsoft, and Google for long-term tech stock investments. The report should include an executive summary with key findings, investment recommendations with rationale, a data table containing founding years, IPO years, time-to-IPO durations, years public as of 2025, and risk assessment bullet points for each company, and a final ranking of the companies for long-term investment potential. Deliver the report as a structured text document.",
+        "parent_task_id": "investment_analysis_001",
+        "task_type": null,
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082551+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.1",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "queue_time_seconds": null,
+        "dependencies": [],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082568+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.2",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "queue_time_seconds": null,
+        "dependencies": [],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082599+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.3",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "queue_time_seconds": null,
+        "dependencies": [],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082602+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.4",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.1"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082606+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.5",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.2"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082609+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.6",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.3"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082612+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.7",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.1"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082615+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.8",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.2"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082618+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.9",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.3"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082621+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.10",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.4",
+            "investment_analysis_001.5",
+            "investment_analysis_001.6"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082624+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.11",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.4",
+            "investment_analysis_001.5",
+            "investment_analysis_001.6"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082628+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.12",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.7"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082632+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.13",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.8"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082635+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.14",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.9"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082637+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.15",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.1"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082643+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.16",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.2"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082646+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.17",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.3"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082648+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.18",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.1"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082651+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.19",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.2"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082654+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.20",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.3"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082656+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_assigned",
+        "task_id": "investment_analysis_001.21",
+        "worker_id": "d2817200-ae43-4b52-a724-83ff6c0868ee",
+        "queue_time_seconds": null,
+        "dependencies": [
+            "investment_analysis_001.1",
+            "investment_analysis_001.2",
+            "investment_analysis_001.3",
+            "investment_analysis_001.4",
+            "investment_analysis_001.5",
+            "investment_analysis_001.6",
+            "investment_analysis_001.7",
+            "investment_analysis_001.8",
+            "investment_analysis_001.9",
+            "investment_analysis_001.10",
+            "investment_analysis_001.11",
+            "investment_analysis_001.12",
+            "investment_analysis_001.13",
+            "investment_analysis_001.14",
+            "investment_analysis_001.15",
+            "investment_analysis_001.16",
+            "investment_analysis_001.17",
+            "investment_analysis_001.18",
+            "investment_analysis_001.19",
+            "investment_analysis_001.20"
+        ],
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082801+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.1",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082865+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.2",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:54:59.082877+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.3",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:08.635496+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.3",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "result_summary": "{\"founding_year\": 1998, \"ipo_year\": 2004, \"historical_milestones\": [\"1996: Development of the search algorithm 'BackRub' by Larry Page and Sergey Brin.\", \"1998: Google founded by Larry Page and Sergey Brin.\", \"2002: Launch of Google News.\", \"2004: Google goes public with its IPO.\", \"2004: Launch of Gmail.\", \"2005: Launch of Google Maps.\", \"2008: Launch of Google Chrome.\", \"2011: Launch of the social network Google+ (shut down in April 2019).\"]}",
+        "processing_time_seconds": 9.552597045898438,
+        "token_usage": {
+            "total_tokens": 3230
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:08.635539+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.6",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:08.635571+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.9",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:08.635589+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.17",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:08.635599+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.20",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:10.401357+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.2",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "result_summary": "{\"founding_year\": 1975, \"ipo_year\": 1986, \"historical_milestones\": [\"Founded by Bill Gates and Paul Allen to market BASIC interpreters for the Altair 8800 in 1975.\", \"Dominated the personal computer operating system market with MS-DOS in the mid-1980s.\", \"Released Windows, becoming the standard operating system for PCs.\"]}",
+        "processing_time_seconds": 11.31844711303711,
+        "token_usage": {
+            "total_tokens": 5387
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:10.401431+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.5",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:10.401481+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.8",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:10.401576+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.16",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:10.401678+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.19",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:17.119170+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.9",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:21.957260+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.6",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:23.309690+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.5",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "result_summary": "The duration from founding to IPO for Microsoft is 11 years.",
+        "processing_time_seconds": 12.908215045928955,
+        "token_usage": {
+            "total_tokens": 2677
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:24.989375+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.20",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "result_summary": "- Red Flags:\n  \u2022 Google+ social network launch in 2011 was ultimately unsuccessful and shut down in 2019, indicating challenges in competing in the social media space.\n\n- Investment Opportunities:\n  \u2022 Rapid innovation with key product launches such as Google News (2002), Gmail (2004), Google Maps (2005), and Google Chrome (2008), demonstrating strong product diversification.\n  \u2022 Relatively short time from founding (1998) to IPO (2004) at 6 years, showing accelerated growth and investor confidence.\n  \u2022 Established as a leader in internet search and advertising with continued growth potential in cloud computing and AI sectors.\n  \u2022 Strong historical milestone timeline indicating a consistent pattern of launching impactful technology products.\n\nOverall, Google exhibits strong growth and innovation opportunities, with minor red flags related to past product failures in diversification efforts.",
+        "processing_time_seconds": 16.353763818740845,
+        "token_usage": {
+            "total_tokens": 1147
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:26.980090+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.19",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "result_summary": "- Red Flags:\n  \u2022 Heavy reliance on the PC operating system market historically, which faces pressure from mobile and cloud platforms.\n  \u2022 Slower pace in newer consumer hardware innovation compared to peers.\n\n- Investment Opportunities:\n  \u2022 Strong historical dominance with MS-DOS and Windows establishing industry standards.\n  \u2022 Founded in 1975, IPO in 1986, indicating early and sustained growth.\n  \u2022 Consistent evolution from OS software to cloud computing and enterprise solutions strengthening diversification.\n  \u2022 Long public tenure providing mature investment stability.\n  \u2022 Solid track record of adapting to changing technology landscapes.\n\nOverall, Microsoft presents as a relatively lower-risk, mature tech investment with ongoing growth potential in cloud and enterprise segments.",
+        "processing_time_seconds": 16.578398942947388,
+        "token_usage": {
+            "total_tokens": 1075
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:30.010770+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.16",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "result_summary": "Microsoft's historical growth trajectory began with its founding in 1975 by Bill Gates and Paul Allen. Initially, the company focused on marketing BASIC interpreters for early microcomputers, gaining early success. A key growth phase occurred in the mid-1980s when Microsoft dominated the personal computer operating system market with MS-DOS. This dominance was solidified with the release of the Windows operating system, becoming the standard OS for PCs, marking a significant expansion phase. Over the years, Microsoft expanded beyond software for personal computers into areas including Internet services, cloud computing, artificial intelligence, and gaming, reflecting diversification and sustained innovation. These strategic expansions have positioned Microsoft as a leading global technology conglomerate, contributing to its continued growth and valuation as one of the largest and most valuable tech companies worldwide.",
+        "processing_time_seconds": 19.60876202583313,
+        "token_usage": {
+            "total_tokens": 2305
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:31.502646+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.17",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "result_summary": "Google's historical growth trajectory demonstrates a rapid and impactful evolution from its founding in 1998 by Larry Page and Sergey Brin to becoming a dominant multinational technology corporation. The key growth phases include the early development of its search algorithm 'BackRub' in 1996, foundational product launches such as Google News in 2002, and the IPO in 2004 which provided capital for aggressive expansion. Post-IPO, Google saw significant product innovations with Gmail and Google Maps in 2004-2005, followed by the launch of the Chrome browser in 2008, which solidified its ecosystem reach. The company also ventured into social networking with Google+ in 2011, albeit with limited long-term success. Throughout these phases, Google transitioned from a search engine to a broad technology powerhouse specializing in areas like cloud computing, advertising, AI, and consumer electronics. Each phase marked significant scaling of operations, product diversification, and market influence, reflecting a pattern of sustained high growth and innovation.",
+        "processing_time_seconds": 22.867033004760742,
+        "token_usage": {
+            "total_tokens": 2413
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:33.239407+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.8",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "result_summary": "Microsoft has been public for 39 years from its IPO year 1986 to the year 2025.",
+        "processing_time_seconds": 22.83789896965027,
+        "token_usage": {
+            "total_tokens": 2678
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:33.239493+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.13",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:36.737996+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.1",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:37.839709+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.6",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "result_summary": "The duration from the founding year 1998 to the IPO year 2004 for Google is 6 full years.",
+        "processing_time_seconds": 15.882488012313843,
+        "token_usage": {
+            "total_tokens": 3256
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:43.823370+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.9",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:45.199086+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.13",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "result_summary": "Microsoft went public in 1986 and has been a public company for 39 years as of 2025. Given this substantial duration since IPO, Microsoft is considered a highly mature investment. Over nearly four decades as a public company, it has demonstrated consistent growth, developed a strong market position, diversified its product and service offerings, and built a robust financial track record. This maturity state generally implies lower volatility compared to younger tech firms, with more predictable cash flows and established competitive advantages. However, investors should also consider that mature companies may have slower growth rates compared to earlier-stage firms, though Microsoft continues to innovate in cloud computing and AI, maintaining growth potential within its mature profile.",
+        "processing_time_seconds": 11.959581851959229,
+        "token_usage": {
+            "total_tokens": 986
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:46.247767+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.1",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "result_summary": "{\"founding_year\": 1976, \"ipo_year\": 1980, \"historical_milestones\": [\"Founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976.\", \"Incorporated as Apple Computer, Inc. in 1977.\", \"Went public with an IPO in 1980.\", \"Renamed Apple Inc. in 2007 to reflect broadening focus beyond computers to consumer electronics.\", \"Launched the iPhone in 2007, revolutionizing the smartphone industry.\", \"Introduced the iPad in 2010, popularizing tablet computing.\", \"Became the first U.S. company to reach a $1 trillion market capitalization in 2018.\"]}",
+        "processing_time_seconds": 9.509768962860107,
+        "token_usage": {
+            "total_tokens": 2560
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:46.247801+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.4",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:46.247816+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.7",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:46.247830+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.15",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:46.247837+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.18",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:48.710346+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.7",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "result_summary": "Apple has been public for 45 years from its IPO year 1980 to the year 2025.",
+        "processing_time_seconds": 2.462496042251587,
+        "token_usage": {
+            "total_tokens": 1418
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:48.710407+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.12",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:49.918641+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.9",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "result_summary": "Google had its IPO in 2004. To calculate the number of years Google has been public from IPO year to the year 2025, we use the formula: Years public = 2025 - IPO year = 2025 - 2004 = 21 years. Therefore, Google has been public for 21 years as of 2025.",
+        "processing_time_seconds": 6.095262050628662,
+        "token_usage": {
+            "total_tokens": 3400
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:55:49.918733+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.14",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:53.870113+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.4",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:57.636300+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.18",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:55:59.563085+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.15",
+        "worker_id": "41dd44b9-5a17-4eee-b439-a7463a575e5c",
+        "result_summary": "Apple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne. The company's growth trajectory features several key phases: Initially focusing on personal computers, Apple incorporated in 1977 and went public with an IPO in 1980, marking its early growth phase. The company experienced significant innovation and expansion, notably shifting its core focus from computers to broader consumer electronics in 2007, reflected in the renaming to Apple Inc. This shift was catalyzed by the launch of the iPhone in 2007, which revolutionized the smartphone industry and triggered a rapid growth phase. The introduction of the iPad in 2010 further popularized new product categories and expanded Apple's market presence. A major milestone was reached in 2018 when Apple became the first U.S. company to reach a $1 trillion market capitalization, underscoring its substantial market growth and dominance. Overall, Apple's growth trajectory is characterized by early innovation in personal computing, followed by strategic diversification into consumer electronics that delivered exponential growth and market leadership.",
+        "processing_time_seconds": 13.31523084640503,
+        "token_usage": {
+            "total_tokens": 2494
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:56:02.173860+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.14",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "result_summary": "Google went public in 2004 and has been publicly traded for 21 years as of 2025. This duration places Google in a mature investment stage, reflecting its established market presence, stable revenue streams, and proven growth history. As a mature company, Google offers relative stability compared to younger tech firms, but growth rates may moderate compared to earlier phases. The investment maturity suggests lower risk typical of well-established tech giants, balanced with opportunities for steady returns and ongoing innovation.",
+        "processing_time_seconds": 12.255121946334839,
+        "token_usage": {
+            "total_tokens": 1041
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:56:04.182385+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.12",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "result_summary": "Apple has been a public company for 45 years since its IPO in 1980. This extensive period of being publicly traded indicates a highly mature investment. Over these decades, Apple has evolved from a niche personal computer maker to a global technology leader with diverse revenue streams, strong brand equity, and consistent innovation. The long tenure on the public market also means substantial historical financial data is available to evaluate its performance, and it has demonstrated resilience through various economic cycles. Therefore, investing in Apple represents a mature-stage opportunity, offering relative stability and proven growth, though the prolonged maturity may imply comparatively lower risk and potentially slower growth than younger tech firms.",
+        "processing_time_seconds": 15.471907138824463,
+        "token_usage": {
+            "total_tokens": 978
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:56:05.896083+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.18",
+        "worker_id": "7b54b202-e388-4fff-b4fb-9435375d0187",
+        "result_summary": "- Red Flags for Apple:\n  \u2022 Market Saturation Risk: With iPhone sales being a substantial revenue driver since 2007, further market saturation could slow growth.\n  \u2022 High Dependence on Flagship Products: Heavy reliance on iPhone, iPad, and Mac increases vulnerability to shifts in consumer preferences or technological disruption.\n  \u2022 Premium Pricing Strategy: Could limit market share growth especially in emerging markets where price sensitivity is higher.\n\n- Investment Opportunities for Apple:\n  \u2022 Strong Historical Growth Milestones: Launch of the iPhone (2007) and iPad (2010) established Apple as a dominant player in consumer electronics.\n  \u2022 Robust Market Capitalization: First U.S. company to reach $1 trillion market cap (2018) demonstrating strong investor confidence and financial strength.\n  \u2022 Diversification Efforts: Expansion beyond computers to electronics and services (e.g., wearables, services ecosystem) reduces risk from any single product category.\n  \u2022 Long Public Market Presence: Public since 1980, offering transparency and demonstrated resilience through multiple market cycles.\n  \u2022 Strong Brand and Ecosystem: High customer loyalty and integrated ecosystem drive recurring revenue and competitive moat.\n\nSummary:\nApple's investment profile is characterized by strong historical innovation milestones that have propelled it to a dominant market position, supported by reaching a $1 trillion market capitalization in 2018. Its IPO in 1980, just 4 years after founding, indicates rapid early growth which has since matured into sustained market presence for over 45 years. Key financial metrics reflect robust investor confidence and financial stability. However, risks such as market saturation and dependence on flagship products remain. The company's strategic diversification and ecosystem expansion present significant opportunities to mitigate these risks and sustain long-term growth potential.",
+        "processing_time_seconds": 8.259761095046997,
+        "token_usage": {
+            "total_tokens": 1609
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:56:08.465530+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.4",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "result_summary": "The duration from founding to IPO for Apple is 4 years, calculated from the founding year 1976 to the IPO year 1980.",
+        "processing_time_seconds": 14.595424175262451,
+        "token_usage": {
+            "total_tokens": 3351
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:56:08.465589+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.10",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:56:08.465606+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.11",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:56:13.584829+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.11",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:56:15.657240+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.10",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "result_summary": "The average time-to-IPO across Apple (4 years), Microsoft (11 years), and Google (6 years) is 7.00 years.",
+        "processing_time_seconds": 7.191634893417358,
+        "token_usage": {
+            "total_tokens": 4518
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:56:17.443713+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.11",
+        "worker_id": "134b0aed-a901-437c-9d49-edfcbed4aa7c",
+        "result_summary": "{\"fastest\": \"Apple\", \"slowest\": \"Microsoft\", \"position_of_remaining_company\": \"Google is in between the fastest and slowest based on time-to-IPO.\"}",
+        "processing_time_seconds": 3.8588809967041016,
+        "token_usage": {
+            "total_tokens": 1751
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:56:17.443788+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_started",
+        "task_id": "investment_analysis_001.21",
+        "worker_id": "d2817200-ae43-4b52-a724-83ff6c0868ee",
+        "metadata": {}
+    },
+    {
+        "timestamp": "2025-11-15T20:56:29.464699+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001.21",
+        "worker_id": "d2817200-ae43-4b52-a724-83ff6c0868ee",
+        "result_summary": "Investment Analysis Report: Apple, Microsoft, and Google for Long-Term Tech Stock Investments\n\nExecutive Summary:\nThis report presents a comprehensive comparison of Apple, Microsoft, and Google as long-term tech stock investments. Founded between 1975 and 1998, these companies have mature public market presences and have innovated significantly to dominate their respective market segments. Apple went public fastest in 4 years, Microsoft took longest at 11 years, and Google was intermediate at 6 years. As of 2025, Apple has been public for 45 years, Microsoft for 39 years, and Google for 21 years, highlighting varying stages of maturity. Each company exhibits strong growth trajectories with some unique risks and opportunities. The long time since IPO for Apple and Microsoft positions them as highly mature and stable, while Google, with a shorter public tenure, balances maturity with substantial growth potential.\n\nInvestment Recommendations:\n1. Apple: Recommended for investors valuing stability combined with a dominant brand and diversified product ecosystem. Its long maturity and robust financial history provide relatively lower risk, though potential slowing growth due to market saturation should be considered. Apple's ongoing diversification and ecosystem expansion suggest steady long-term returns.\n\n2. Microsoft: Also highly recommended for long-term investors seeking a mature, stable investment with strong growth prospects in cloud computing and AI. Microsoft's diversification beyond traditional PC operating systems to enterprise and cloud services lowers its risk profile and supports sustainable growth.\n\n3. Google (Alphabet): Recommended for investors comfortable with moderately less mature investments but seeking growth driven by innovation in search, advertising, cloud computing, and AI. Though slightly younger as a public company, Google displays a strong growth trajectory and product diversification, with manageable risks.\n\nData Table:\n| Company | Founding Year | IPO Year | Time to IPO (years) | Years Public (as of 2025) |\n|---------|--------------|----------|---------------------|---------------------------|\n| Apple   | 1976         | 1980     | 4                   | 45                        |\n| Microsoft| 1975        | 1986     | 11                  | 39                        |\n| Google  | 1998         | 2004     | 6                   | 21                        |\n\nRisk Assessment:\nApple:\n- Market saturation risk due to heavy reliance on flagship products like iPhone.\n- Premium pricing limits growth in emerging markets.\n- Strong brand loyalty and large ecosystem reduce dependence on single products.\n\nMicrosoft:\n- Historically dependent on PC OS market, facing competitive industry shifts.\n- Slower in consumer hardware innovation but strong in cloud and AI sectors.\n- Diversified enterprise and cloud services lower risk.\n\nGoogle:\n- Minor risk from past product failures (e.g., Google+).\n- Strong leadership in search, advertising, and emerging tech areas like AI.\n- Rapid innovation and product diversification support continued growth.\n\nFinal Ranking for Long-Term Investment Potential:\n1. Microsoft: Best balance of maturity, diversification, and growth potential.\n2. Apple: Mature and stable with strong brand and ecosystem, slightly higher risk from market saturation.\n3. Google: High growth potential with somewhat shorter market history, suitable for investors accepting moderate maturity risk.\n\nThis ranking reflects each company's maturity, growth trajectory, and intrinsic investment risks with data-driven rationale for long-term investment in the evolving tech sector.",
+        "processing_time_seconds": 12.020669221878052,
+        "token_usage": {
+            "total_tokens": 4840
+        },
+        "metadata": {
+            "current_state": "DONE"
+        }
+    },
+    {
+        "timestamp": "2025-11-15T20:56:29.464806+00:00",
+        "workforce_id": "4589372224",
+        "event_type": "task_completed",
+        "task_id": "investment_analysis_001",
+        "worker_id": "unknown",
+        "result_summary": "--- Subtask investment_analysis_001.1 Result ---\n{\"founding_year\": 1976, \"ipo_year\": 1980, \"historical_milestones\": [\"Founded by Steve Jobs, Steve Wozniak, and Ronald Wayne in 1976.\", \"Incorporated as Apple Computer, Inc. in 1977.\", \"Went public with an IPO in 1980.\", \"Renamed Apple Inc. in 2007 to reflect broadening focus beyond computers to consumer electronics.\", \"Launched the iPhone in 2007, revolutionizing the smartphone industry.\", \"Introduced the iPad in 2010, popularizing tablet computing.\", \"Became the first U.S. company to reach a $1 trillion market capitalization in 2018.\"]}\n\n--- Subtask investment_analysis_001.2 Result ---\n{\"founding_year\": 1975, \"ipo_year\": 1986, \"historical_milestones\": [\"Founded by Bill Gates and Paul Allen to market BASIC interpreters for the Altair 8800 in 1975.\", \"Dominated the personal computer operating system market with MS-DOS in the mid-1980s.\", \"Released Windows, becoming the standard operating system for PCs.\"]}\n\n--- Subtask investment_analysis_001.3 Result ---\n{\"founding_year\": 1998, \"ipo_year\": 2004, \"historical_milestones\": [\"1996: Development of the search algorithm 'BackRub' by Larry Page and Sergey Brin.\", \"1998: Google founded by Larry Page and Sergey Brin.\", \"2002: Launch of Google News.\", \"2004: Google goes public with its IPO.\", \"2004: Launch of Gmail.\", \"2005: Launch of Google Maps.\", \"2008: Launch of Google Chrome.\", \"2011: Launch of the social network Google+ (shut down in April 2019).\"]}\n\n--- Subtask investment_analysis_001.4 Result ---\nThe duration from founding to IPO for Apple is 4 years, calculated from the founding year 1976 to the IPO year 1980.\n\n--- Subtask investment_analysis_001.5 Result ---\nThe duration from founding to IPO for Microsoft is 11 years.\n\n--- Subtask investment_analysis_001.6 Result ---\nThe duration from the founding year 1998 to the IPO year 2004 for Google is 6 full years.\n\n--- Subtask investment_analysis_001.7 Result ---\nApple has been public for 45 years from its IPO year 1980 to the year 2025.\n\n--- Subtask investment_analysis_001.8 Result ---\nMicrosoft has been public for 39 years from its IPO year 1986 to the year 2025.\n\n--- Subtask investment_analysis_001.9 Result ---\nGoogle had its IPO in 2004. To calculate the number of years Google has been public from IPO year to the year 2025, we use the formula: Years public = 2025 - IPO year = 2025 - 2004 = 21 years. Therefore, Google has been public for 21 years as of 2025.\n\n--- Subtask investment_analysis_001.10 Result ---\nThe average time-to-IPO across Apple (4 years), Microsoft (11 years), and Google (6 years) is 7.00 years.\n\n--- Subtask investment_analysis_001.11 Result ---\n{\"fastest\": \"Apple\", \"slowest\": \"Microsoft\", \"position_of_remaining_company\": \"Google is in between the fastest and slowest based on time-to-IPO.\"}\n\n--- Subtask investment_analysis_001.12 Result ---\nApple has been a public company for 45 years since its IPO in 1980. This extensive period of being publicly traded indicates a highly mature investment. Over these decades, Apple has evolved from a niche personal computer maker to a global technology leader with diverse revenue streams, strong brand equity, and consistent innovation. The long tenure on the public market also means substantial historical financial data is available to evaluate its performance, and it has demonstrated resilience through various economic cycles. Therefore, investing in Apple represents a mature-stage opportunity, offering relative stability and proven growth, though the prolonged maturity may imply comparatively lower risk and potentially slower growth than younger tech firms.\n\n--- Subtask investment_analysis_001.13 Result ---\nMicrosoft went public in 1986 and has been a public company for 39 years as of 2025. Given this substantial duration since IPO, Microsoft is considered a highly mature investment. Over nearly four decades as a public company, it has demonstrated consistent growth, developed a strong market position, diversified its product and service offerings, and built a robust financial track record. This maturity state generally implies lower volatility compared to younger tech firms, with more predictable cash flows and established competitive advantages. However, investors should also consider that mature companies may have slower growth rates compared to earlier-stage firms, though Microsoft continues to innovate in cloud computing and AI, maintaining growth potential within its mature profile.\n\n--- Subtask investment_analysis_001.14 Result ---\nGoogle went public in 2004 and has been publicly traded for 21 years as of 2025. This duration places Google in a mature investment stage, reflecting its established market presence, stable revenue streams, and proven growth history. As a mature company, Google offers relative stability compared to younger tech firms, but growth rates may moderate compared to earlier phases. The investment maturity suggests lower risk typical of well-established tech giants, balanced with opportunities for steady returns and ongoing innovation.\n\n--- Subtask investment_analysis_001.15 Result ---\nApple Inc. was founded in 1976 by Steve Jobs, Steve Wozniak, and Ronald Wayne. The company's growth trajectory features several key phases: Initially focusing on personal computers, Apple incorporated in 1977 and went public with an IPO in 1980, marking its early growth phase. The company experienced significant innovation and expansion, notably shifting its core focus from computers to broader consumer electronics in 2007, reflected in the renaming to Apple Inc. This shift was catalyzed by the launch of the iPhone in 2007, which revolutionized the smartphone industry and triggered a rapid growth phase. The introduction of the iPad in 2010 further popularized new product categories and expanded Apple's market presence. A major milestone was reached in 2018 when Apple became the first U.S. company to reach a $1 trillion market capitalization, underscoring its substantial market growth and dominance. Overall, Apple's growth trajectory is characterized by early innovation in personal computing, followed by strategic diversification into consumer electronics that delivered exponential growth and market leadership.\n\n--- Subtask investment_analysis_001.16 Result ---\nMicrosoft's historical growth trajectory began with its founding in 1975 by Bill Gates and Paul Allen. Initially, the company focused on marketing BASIC interpreters for early microcomputers, gaining early success. A key growth phase occurred in the mid-1980s when Microsoft dominated the personal computer operating system market with MS-DOS. This dominance was solidified with the release of the Windows operating system, becoming the standard OS for PCs, marking a significant expansion phase. Over the years, Microsoft expanded beyond software for personal computers into areas including Internet services, cloud computing, artificial intelligence, and gaming, reflecting diversification and sustained innovation. These strategic expansions have positioned Microsoft as a leading global technology conglomerate, contributing to its continued growth and valuation as one of the largest and most valuable tech companies worldwide.\n\n--- Subtask investment_analysis_001.17 Result ---\nGoogle's historical growth trajectory demonstrates a rapid and impactful evolution from its founding in 1998 by Larry Page and Sergey Brin to becoming a dominant multinational technology corporation. The key growth phases include the early development of its search algorithm 'BackRub' in 1996, foundational product launches such as Google News in 2002, and the IPO in 2004 which provided capital for aggressive expansion. Post-IPO, Google saw significant product innovations with Gmail and Google Maps in 2004-2005, followed by the launch of the Chrome browser in 2008, which solidified its ecosystem reach. The company also ventured into social networking with Google+ in 2011, albeit with limited long-term success. Throughout these phases, Google transitioned from a search engine to a broad technology powerhouse specializing in areas like cloud computing, advertising, AI, and consumer electronics. Each phase marked significant scaling of operations, product diversification, and market influence, reflecting a pattern of sustained high growth and innovation.\n\n--- Subtask investment_analysis_001.18 Result ---\n- Red Flags for Apple:\n  \u2022 Market Saturation Risk: With iPhone sales being a substantial revenue driver since 2007, further market saturation could slow growth.\n  \u2022 High Dependence on Flagship Products: Heavy reliance on iPhone, iPad, and Mac increases vulnerability to shifts in consumer preferences or technological disruption.\n  \u2022 Premium Pricing Strategy: Could limit market share growth especially in emerging markets where price sensitivity is higher.\n\n- Investment Opportunities for Apple:\n  \u2022 Strong Historical Growth Milestones: Launch of the iPhone (2007) and iPad (2010) established Apple as a dominant player in consumer electronics.\n  \u2022 Robust Market Capitalization: First U.S. company to reach $1 trillion market cap (2018) demonstrating strong investor confidence and financial strength.\n  \u2022 Diversification Efforts: Expansion beyond computers to electronics and services (e.g., wearables, services ecosystem) reduces risk from any single product category.\n  \u2022 Long Public Market Presence: Public since 1980, offering transparency and demonstrated resilience through multiple market cycles.\n  \u2022 Strong Brand and Ecosystem: High customer loyalty and integrated ecosystem drive recurring revenue and competitive moat.\n\nSummary:\nApple's investment profile is characterized by strong historical innovation milestones that have propelled it to a dominant market position, supported by reaching a $1 trillion market capitalization in 2018. Its IPO in 1980, just 4 years after founding, indicates rapid early growth which has since matured into sustained market presence for over 45 years. Key financial metrics reflect robust investor confidence and financial stability. However, risks such as market saturation and dependence on flagship products remain. The company's strategic diversification and ecosystem expansion present significant opportunities to mitigate these risks and sustain long-term growth potential.\n\n--- Subtask investment_analysis_001.19 Result ---\n- Red Flags:\n  \u2022 Heavy reliance on the PC operating system market historically, which faces pressure from mobile and cloud platforms.\n  \u2022 Slower pace in newer consumer hardware innovation compared to peers.\n\n- Investment Opportunities:\n  \u2022 Strong historical dominance with MS-DOS and Windows establishing industry standards.\n  \u2022 Founded in 1975, IPO in 1986, indicating early and sustained growth.\n  \u2022 Consistent evolution from OS software to cloud computing and enterprise solutions strengthening diversification.\n  \u2022 Long public tenure providing mature investment stability.\n  \u2022 Solid track record of adapting to changing technology landscapes.\n\nOverall, Microsoft presents as a relatively lower-risk, mature tech investment with ongoing growth potential in cloud and enterprise segments.\n\n--- Subtask investment_analysis_001.20 Result ---\n- Red Flags:\n  \u2022 Google+ social network launch in 2011 was ultimately unsuccessful and shut down in 2019, indicating challenges in competing in the social media space.\n\n- Investment Opportunities:\n  \u2022 Rapid innovation with key product launches such as Google News (2002), Gmail (2004), Google Maps (2005), and Google Chrome (2008), demonstrating strong product diversification.\n  \u2022 Relatively short time from founding (1998) to IPO (2004) at 6 years, showing accelerated growth and investor confidence.\n  \u2022 Established as a leader in internet search and advertising with continued growth potential in cloud computing and AI sectors.\n  \u2022 Strong historical milestone timeline indicating a consistent pattern of launching impactful technology products.\n\nOverall, Google exhibits strong growth and innovation opportunities, with minor red flags related to past product failures in diversification efforts.\n\n--- Subtask investment_analysis_001.21 Result ---\nInvestment Analysis Report: Apple, Microsoft, and Google for Long-Term Tech Stock Investments\n\nExecutive Summary:\nThis report presents a comprehensive comparison of Apple, Microsoft, and Google as long-term tech stock investments. Founded between 1975 and 1998, these companies have mature public market presences and have innovated significantly to dominate their respective market segments. Apple went public fastest in 4 years, Microsoft took longest at 11 years, and Google was intermediate at 6 years. As of 2025, Apple has been public for 45 years, Microsoft for 39 years, and Google for 21 years, highlighting varying stages of maturity. Each company exhibits strong growth trajectories with some unique risks and opportunities. The long time since IPO for Apple and Microsoft positions them as highly mature and stable, while Google, with a shorter public tenure, balances maturity with substantial growth potential.\n\nInvestment Recommendations:\n1. Apple: Recommended for investors valuing stability combined with a dominant brand and diversified product ecosystem. Its long maturity and robust financial history provide relatively lower risk, though potential slowing growth due to market saturation should be considered. Apple's ongoing diversification and ecosystem expansion suggest steady long-term returns.\n\n2. Microsoft: Also highly recommended for long-term investors seeking a mature, stable investment with strong growth prospects in cloud computing and AI. Microsoft's diversification beyond traditional PC operating systems to enterprise and cloud services lowers its risk profile and supports sustainable growth.\n\n3. Google (Alphabet): Recommended for investors comfortable with moderately less mature investments but seeking growth driven by innovation in search, advertising, cloud computing, and AI. Though slightly younger as a public company, Google displays a strong growth trajectory and product diversification, with manageable risks.\n\nData Table:\n| Company | Founding Year | IPO Year | Time to IPO (years) | Years Public (as of 2025) |\n|---------|--------------|----------|---------------------|---------------------------|\n| Apple   | 1976         | 1980     | 4                   | 45                        |\n| Microsoft| 1975        | 1986     | 11                  | 39                        |\n| Google  | 1998         | 2004     | 6                   | 21                        |\n\nRisk Assessment:\nApple:\n- Market saturation risk due to heavy reliance on flagship products like iPhone.\n- Premium pricing limits growth in emerging markets.\n- Strong brand loyalty and large ecosystem reduce dependence on single products.\n\nMicrosoft:\n- Historically dependent on PC OS market, facing competitive industry shifts.\n- Slower in consumer hardware innovation but strong in cloud and AI sectors.\n- Diversified enterprise and cloud services lower risk.\n\nGoogle:\n- Minor risk from past product failures (e.g., Google+).\n- Strong leadership in search, advertising, and emerging tech areas like AI.\n- Rapid innovation and product diversification support continued growth.\n\nFinal Ranking for Long-Term Investment Potential:\n1. Microsoft: Best balance of maturity, diversification, and growth potential.\n2. Apple: Mature and stable with strong brand and ecosystem, slightly higher risk from market saturation.\n3. Google: High growth potential with somewhat shorter market history, suitable for investors accepting moderate maturity risk.\n\nThis ranking reflects each company's maturity, growth trajectory, and intrinsic investment risks with data-driven rationale for long-term investment in the evolving tech sector.",
+        "processing_time_seconds": null,
+        "token_usage": {},
+        "metadata": {
+            "current_state": "DONE"
+        }
+    }
+]
